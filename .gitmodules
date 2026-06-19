@@ -1,0 +1,6 @@
+[submodule "src"]
+	path = src
+	url = git@github.com:shivamhingorani/UW-CSE143-homework8.git
+[submodule "bonus"]
+	path = bonus
+	url = git@github.com:shivamhingorani/UW-CSE143-homework8bonus.git
